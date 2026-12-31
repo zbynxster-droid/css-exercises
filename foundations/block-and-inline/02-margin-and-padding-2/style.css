@@ -1,3 +1,7 @@
+* {
+font-size: 16px;
+padding: 8px;
+}
 body {
   background: gray;
   font-family: sans-serif;
@@ -6,7 +10,7 @@ body {
 .card {
   width: 400px;
   background: white;
-  margin: 16px auto;
+  margin: 8px auto;
 }
 
 .title,
@@ -15,6 +19,18 @@ body {
   background: dodgerblue;
 }
 
+.title {
+  margin: 8px 0;
+}
+
+.button-container {
+  text-align: center;
+  margin-top: 8px;
+}
+
 button {
   background: white;
+  display: block;
+  margin: auto;
+  padding: 8px 24px;
 }
